@@ -1,7 +1,7 @@
 # AGENTS.md — eniyiseofirmasi.com
 
 ## Workspace (most important rule)
-- This repository root IS the project and the published site (Cloudflare Pages serves the repo root as-is, no build step).
+- This repository root IS the project and the published site (GitHub Pages serves the `main` branch root as-is, no build step; `CNAME` and `.nojekyll` must stay in the repo root).
 - Edit files in place. NEVER create a new project, a new top-level folder or a copy of the site.
 - Scratch scripts go outside the repo (or in a git-ignored folder), never committed into the site.
 - Work on a branch and open a PR; do not push directly to main.
