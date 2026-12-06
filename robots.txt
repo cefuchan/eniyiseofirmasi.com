@@ -1,0 +1,36 @@
+User-agent: *
+Allow: /
+
+# OAI-SearchBot taramasına izin verilir.
+User-agent: OAI-SearchBot
+Allow: /
+
+# ChatGPT-User erişimine izin verilir.
+User-agent: ChatGPT-User
+Allow: /
+
+# GPTBot taramasına izin verilir.
+User-agent: GPTBot
+Allow: /
+
+# PerplexityBot taramasına izin verilir.
+User-agent: PerplexityBot
+Allow: /
+
+# ClaudeBot taramasına izin verilir.
+User-agent: ClaudeBot
+Allow: /
+
+# Google-Extended erişimine izin verilir.
+User-agent: Google-Extended
+Allow: /
+
+# Bingbot taramasına izin verilir.
+User-agent: Bingbot
+Allow: /
+
+# Googlebot taramasına izin verilir.
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://eniyiseofirmasi.com/sitemap.xml

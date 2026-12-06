@@ -1,0 +1,44 @@
+# eniyiseofirması
+
+> eniyiseofirması, Türkiye’de teknik SEO, yerel SEO, yapay zekâ görünürlüğü (GEO), SEO içerik üretimi ve SEO uyumlu web tasarım hizmetleri sunan bir stüdyodur.
+
+## Hizmetler
+
+- [SEO hizmetleri](https://eniyiseofirmasi.com/hizmetler/): Stüdyonun hizmet alanlarına genel bakış.
+- [Teknik SEO](https://eniyiseofirmasi.com/hizmetler/teknik-seo/): Tarama, dizine ekleme, hız ve yapısal veri sorunlarının tespiti ve çözümü.
+- [Yerel SEO](https://eniyiseofirmasi.com/hizmetler/yerel-seo/): Google İşletme Profili, yerel anahtar kelimeler ve yorum stratejisi.
+- [GEO ve yapay zekâ SEO](https://eniyiseofirmasi.com/hizmetler/geo-yapay-zeka-seo/): Yapay zekâ yanıtlarında görünürlük için içerik ve teknik altyapı çalışması.
+- [SEO uyumlu içerik](https://eniyiseofirmasi.com/hizmetler/seo-icerik/): Arama niyetine göre içerik planlama, yazım ve güncelleme.
+- [SEO uyumlu web tasarım](https://eniyiseofirmasi.com/hizmetler/seo-uyumlu-web-tasarim/): Yeni site kurulumu veya mevcut sitenin SEO gözetilerek yenilenmesi.
+- [Diş kliniği SEO](https://eniyiseofirmasi.com/sektorler/dis-klinigi-seo/): Diş kliniklerine yönelik teknik SEO, yerel görünürlük ve hasta bilgilendirme içeriği.
+- [Ücretsiz SEO analizi](https://eniyiseofirmasi.com/seo-analizi/): Sitenizin teknik, içerik ve sıralama durumuyla ilgili ön analiz talep edin.
+
+## Kurumsal
+
+- [Ana sayfa](https://eniyiseofirmasi.com/): SEO ve GEO stüdyosunun yaklaşımı ve hizmetlerine giriş.
+- [Hakkımızda](https://eniyiseofirmasi.com/hakkimizda/): Stüdyonun hikâyesi ve çalışma ilkeleri.
+- [Nasıl çalışıyoruz?](https://eniyiseofirmasi.com/nasil-calisiyoruz/): Analiz, strateji, uygulama ve aylık raporlama süreci.
+- [Gizlilik politikası](https://eniyiseofirmasi.com/gizlilik-politikasi/): Veri toplama, güvenlik ve çerez kullanımı hakkında bilgi.
+- [KVKK aydınlatma metni](https://eniyiseofirmasi.com/kvkk-aydinlatma-metni/): Kişisel verilerin işlenmesi ve ilgili kişi hakları hakkında bilgi.
+
+## Rehberler
+
+- [SEO blogu](https://eniyiseofirmasi.com/blog/): SEO ve yapay zekâ görünürlüğü hakkında rehberler ve kontrol listeleri.
+- [SEO firması nasıl seçilir?](https://eniyiseofirmasi.com/blog/seo-firmasi-nasil-secilir/): Teklifleri, iş kapsamını ve raporlamayı değerlendirmek için 12 soru.
+- [Sık yapılan SEO hataları](https://eniyiseofirmasi.com/blog/seo-hatalari/): Yaygın beş SEO hatası ve uygulanabilir çözümleri.
+- [Google sitemi neden göstermiyor?](https://eniyiseofirmasi.com/blog/google-sitemi-gostermiyor/): Search Console ile tarama, noindex ve canonical sorunlarını teşhis etme rehberi.
+- [GEO nedir? SEO ile farkı ne?](https://eniyiseofirmasi.com/blog/geo-nedir/): SEO ile GEO’nun ortak noktalarını, yapay zekâ aramalarına hazırlığı ve ölçümü anlatan rehber.
+- [Google İşletme Profili nasıl açılır ve doğru doldurulur?](https://eniyiseofirmasi.com/blog/google-isletme-profili-nasil-acilir/): Google Haritalar kaydı, profil alanları ve işletme doğrulaması için uygulama rehberi.
+- [Sık sorulan sorular](https://eniyiseofirmasi.com/sss/): SEO, GEO, hizmet kapsamı ve fiyatlandırma hakkında yanıtlar.
+
+## İletişim
+
+- E-posta: info@eniyiseofirmasi.com
+- [İletişim](https://eniyiseofirmasi.com/iletisim/): Sorularınızı ve iş birliği taleplerinizi iletebileceğiniz iletişim kanalları.
+
+## English
+
+- [English home](https://eniyiseofirmasi.com/en/)
+- [Services](https://eniyiseofirmasi.com/en/services/)
+- [SEO and GEO guides](https://eniyiseofirmasi.com/en/blog/)
+- [Contact](https://eniyiseofirmasi.com/en/contact/)

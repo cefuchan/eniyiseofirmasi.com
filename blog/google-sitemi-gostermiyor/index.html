@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Google sitemi neden göstermiyor? Dizine eklenme rehberi</title>
+  <meta name="description" content="Google sitemi göstermiyor diyorsanız Search Console’da dizin durumunu kontrol edin. Noindex, tarama ve canonical sorunlarını adım adım teşhis edin.">
+  <link rel="canonical" href="https://eniyiseofirmasi.com/blog/google-sitemi-gostermiyor/">
+  <meta name="theme-color" content="#0F1115">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="eniyiseofirması">
+  <meta property="og:title" content="Google sitemi neden göstermiyor? Dizine eklenme rehberi">
+  <meta property="og:description" content="Google sitemi göstermiyor diyorsanız Search Console’da dizin durumunu kontrol edin. Noindex, tarama ve canonical sorunlarını adım adım teşhis edin.">
+  <meta property="og:url" content="https://eniyiseofirmasi.com/blog/google-sitemi-gostermiyor/">
+  <meta property="og:image" content="https://eniyiseofirmasi.com/assets/blog/google-sitemi-gostermiyor.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Google sitemi neden göstermiyor? Dizine eklenme rehberi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Google sitemi neden göstermiyor? Dizine eklenme rehberi">
+  <meta name="twitter:description" content="Google sitemi göstermiyor diyorsanız Search Console’da dizin durumunu kontrol edin. Noindex, tarama ve canonical sorunlarını adım adım teşhis edin.">
+  <meta name="twitter:image" content="https://eniyiseofirmasi.com/assets/blog/google-sitemi-gostermiyor.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://eniyiseofirmasi.com/blog/google-sitemi-gostermiyor/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Ana sayfa",
+          "item": "https://eniyiseofirmasi.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://eniyiseofirmasi.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Google sitemi neden göstermiyor?",
+          "item": "https://eniyiseofirmasi.com/blog/google-sitemi-gostermiyor/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://eniyiseofirmasi.com/blog/google-sitemi-gostermiyor/#article",
+      "headline": "Google sitemi neden göstermiyor? Dizine eklenme rehberi",
+      "description": "Google sitemi göstermiyor diyorsanız Search Console’da dizin durumunu kontrol edin. Noindex, tarama ve canonical sorunlarını adım adım teşhis edin.",
+      "datePublished": "2026-11-18",
+      "dateModified": "2026-11-20",
+      "author": {
+        "@type": "Person",
+        "name": "Cafer İhsan Arpacı",
+        "url": "https://eniyiseofirmasi.com/hakkimizda/"
+      },
+      "publisher": {
+        "@id": "https://eniyiseofirmasi.com/#org"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://eniyiseofirmasi.com/blog/google-sitemi-gostermiyor/",
+        "isPartOf": {
+          "@id": "https://eniyiseofirmasi.com/#website"
+        }
+      },
+      "inLanguage": "tr",
+      "image": "https://eniyiseofirmasi.com/assets/blog/google-sitemi-gostermiyor.png",
+      "citation": [
+        "https://support.google.com/webmasters/answer/12482179",
+        "https://developers.google.com/search/docs/crawling-indexing/block-indexing",
+        "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+        "https://support.google.com/webmasters/answer/10264824",
+        "https://developers.google.com/search/help/crawling-index-faq"
+      ],
+      "wordCount": 1743,
+      "timeRequired": "PT9M"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://eniyiseofirmasi.com/blog/google-sitemi-gostermiyor/#sss",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Sayfam dizindeyse neden hedef kelimede görünmüyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dizine eklenmek, her sorguda görünmeyi garanti etmez. Search Console’da sayfayı ve hedef sorguyu birlikte filtreleyin. İçeriğin o sorguya hangi yanıtı verdiğini inceleyin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Canlı test başarılıysa sayfam kesin dizinde mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Canlı test mevcut sayfanın erişimini değerlendirir. Dizinde olup olmadığını URL Denetimi’nin dizindeki kayıt bölümünden kontrol edin. Başarılı canlı test tek başına dizin garantisi vermez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "robots.txt engelini kaldırınca noindex de kalkar mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "robots.txt ve noindex farklı ayarlardır. Taramayı açtıktan sonra yayındaki sayfanın robots meta etiketini ve X-Robots-Tag başlığını ayrıca kontrol edin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Google farklı bir canonical seçerse ne yapmalısınız?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Önce iki adresin aynı içeriği sunup sunmadığını kontrol edin. Tercih ettiğiniz URL’yi site haritası, iç bağlantılar ve canonical bildirimi boyunca tutarlı kullanın."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dizine ekleme isteğini ne zaman göndermelisiniz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İlgili sorunu düzelttikten ve canlı sayfayı kontrol ettikten sonra istek gönderebilirsiniz. Sonucu daha sonra URL Denetimi’nden izleyin. Aynı isteği yinelemek yerine durumun değişip değişmediğini kaydedin."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <!-- language-alternates -->
+  <link rel="alternate" hreflang="tr" href="https://eniyiseofirmasi.com/blog/google-sitemi-gostermiyor/">
+  <link rel="alternate" hreflang="en" href="https://eniyiseofirmasi.com/en/blog/why-google-is-not-showing-my-website/">
+  <link rel="alternate" hreflang="x-default" href="https://eniyiseofirmasi.com/blog/google-sitemi-gostermiyor/">
+  <!-- /language-alternates -->
+</head>
+<body class="sub">
+  <header>
+    <nav class="nav" aria-label="Ana menü">
+      <a class="logo" href="/" aria-label="eniyiseofirması ana sayfa"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="currentColor"/><circle cx="28" cy="28" r="15" fill="none" stroke="#C8F05A" stroke-width="6"/><line x1="39.5" y1="39.5" x2="50" y2="50" stroke="#C8F05A" stroke-width="7" stroke-linecap="round"/><polyline points="24.5,23 29.5,19.5 29.5,36" fill="none" stroke="#C8F05A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>eniyi</b>seofirması</span></a>
+      <div class="nav__links">
+      <a href="/hizmetler/">Hizmetler</a>
+      <a href="/nasil-calisiyoruz/">Süreç</a>
+      <a href="/blog/" aria-current="location">Blog</a>
+      <a href="/hakkimizda/">Hakkımızda</a>
+      <a href="/iletisim/">İletişim</a>
+      </div>
+      <a class="nav__cta" href="/seo-analizi/">Ücretsiz analiz</a>
+      <div class="language-switch" role="group" aria-label="Dil seçimi"><a href="/blog/google-sitemi-gostermiyor/" lang="tr" hreflang="tr" aria-label="Türkçe" aria-current="true">TR</a><a href="/en/blog/why-google-is-not-showing-my-website/" lang="en" hreflang="en" aria-label="English">EN</a></div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menü"></button>
+    </nav>
+    <nav id="menu" aria-label="Mobil menü" hidden>
+      <ul>
+          <li><a href="/hizmetler/">Hizmetler</a></li>
+          <li><a href="/nasil-calisiyoruz/">Süreç</a></li>
+          <li><a href="/blog/" aria-current="location">Blog</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+      </ul>
+      <a class="btn btn--primary" href="/seo-analizi/">Ücretsiz analiz</a>
+    </nav>
+  </header>
+    <main id="icerik" class="blog-post">
+    <article class="blog-post-inner" aria-labelledby="yazi-baslik">
+      <header class="blog-header">
+        <nav class="breadcrumb" aria-label="İçerik yolu">
+          <ol>
+            <li><a href="/">Ana sayfa</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><span aria-current="page">Dizine eklenme rehberi</span></li>
+          </ol>
+        </nav>
+        <div class="blog-chips">
+        <span class="chip">Teknik SEO</span></div>
+        <h1 id="yazi-baslik">Google sitemi neden göstermiyor? Dizine eklenme rehberi</h1>
+        <p class="blog-meta"><span>Yazar: <a href="/hakkimizda/">Cafer İhsan Arpacı</a></span><span>Yayın: <time datetime="2026-11-18">18 Kasım 2026</time></span><span>Son güncelleme: <time datetime="2026-11-20">20 Kasım 2026</time></span><span>9 dk okuma</span></p>
+      </header>
+      <img class="blog-cover" src="../../assets/blog/google-sitemi-gostermiyor.png" width="1200" height="630" alt="Google sitemi neden göstermiyor? Dizine eklenme rehberi" fetchpriority="high">
+      <div class="prose blog-prose">
+        <aside class="blog-review" aria-label="Uzman kontrolü">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="m8 12 3 3 5-6" stroke="currentColor" stroke-width="1.5"/></svg>
+          <p>Uzman kontrolü: <a href="/hakkimizda/">Cafer İhsan Arpacı</a> · SEO ve GEO Danışmanı · Kontrol tarihi: <time datetime="2026-11-20">20 Kasım 2026</time></p>
+        </aside>
+        <aside class="blog-answer" aria-label="Kısa cevap">
+          <p class="blog-label">KISA CEVAP</p>
+          <p>“Google sitemi göstermiyor” diyorsanız önce görünmesini istediğiniz adresi Search Console’daki URL Denetimi aracına girin. Sayfa dizinde yoksa tarama, noindex ve canonical durumunu kontrol edin. Sayfa dizindeyse Performans raporunda hangi sorgularda gösterim aldığını inceleyin. <sup><a href="#kaynak-1" aria-label="Kaynak 1">[1]</a></sup></p>
+        </aside>
+        <p>Sitenizin görünmemesi bazen tek bir URL’yi, bazen ortak bir sayfa şablonunu etkiler. Teşhisi önemli bir sayfanın tam adresiyle başlatın.</p>
+        <p>Rehber boyunca dizindeki kayıtla canlı testin farkını, tarama engellerini ve tercih edilen URL’yi kontrol edeceksiniz. Her düzeltmenin ardından aynı adresi yeniden inceleyin.</p>
+        <nav class="callout blog-toc" aria-label="Bu yazıda">
+          <p class="blog-label">Bu yazıda</p>
+          <ol>
+            <li><a href="#dizin-durumu">Sitem Google’da çıkmıyor, sayfam dizinde mi?</a></li>
+            <li><a href="#url-denetimi">Search Console’da dizine ekleme durumu nasıl kontrol edilir?</a></li>
+            <li><a href="#tarama-ve-noindex">Noindex veya robots.txt sayfamın görünmesini engelliyor mu?</a></li>
+            <li><a href="#canonical">Google neden başka bir adresi dizine ekliyor?</a></li>
+            <li><a href="#dizin-raporu">Google sayfamı keşfetti veya taradı ama neden dizine eklemedi?</a></li>
+            <li><a href="#dizine-ekleme">Dizine ekleme isteği ne zaman gönderilir?</a></li>
+            <li><a href="#kontrol-listesi">Kısa kontrol listesi</a></li>
+            <li><a href="#sik-sorulan-sorular">Sık sorulan sorular</a></li>
+            <li><a href="#sonuc">Sonuç</a></li>
+            <li><a href="#kaynaklar">Kaynaklar</a></li>
+            <li><a href="#benzer-yazilar">Benzer yazılar</a></li>
+          </ol>
+        </nav>
+        <section aria-labelledby="dizin-durumu">
+          <h2 id="dizin-durumu">Sitem Google’da çıkmıyor, sayfam dizinde mi?</h2>
+          <p>Önce sorunun kapsamını belirleyin. Ana sayfanız hiç görünmüyor mu? Yeni eklediğiniz bir hizmet sayfası mı eksik? Yoksa sayfa marka adınızla çıkıyor ama hedeflediğiniz aramada görünmüyor mu? Kontrole önemli bir URL ile başlarsanız sorunun sayfaya özgü olup olmadığını daha kolay anlarsınız.</p>
+          <p>Google önce adresi keşfeder ve taramaya çalışır. Ardından sayfanın içeriğini değerlendirir ve dizine alıp almayacağına karar verir. Dizindeki bir sayfanın hangi aramada gösterileceği ise sorguya göre belirlenir. Bu nedenle bir arkadaşınızın telefonunda sayfanızı bulamaması, tek başına dizin sorunu olduğunu göstermez.</p>
+          <p>Arama kutusunda sayfanın tam adresini veya <code>site:</code> sorgusunu denemek ilk bakışta fikir verebilir. Kesin teşhis için URL Denetimi’ni kullanın. Denetimde sayfanız dizinde görünüyorsa Performans raporunu sayfa ve hedef sorguya göre filtreleyin. Gösterim varsa Google sayfayı o rapor kapsamındaki aramalarda göstermiştir. Filtreyi marka adıyla ve müşterinizin kullanabileceği bir hizmet sorgusuyla ayrı ayrı deneyin.</p>
+          <figure class="blog-figure">
+            <ol class="blog-flow">
+              <li><strong>URL’yi seçin</strong><span>Tek bir adresle başlayın.</span></li>
+              <li><strong>Durumu okuyun</strong><span>Dizin ve canlı testi ayırın.</span></li>
+              <li><strong>Doğrulayın</strong><span>Düzeltme sonrası yeniden bakın.</span></li>
+            </ol>
+            <figcaption>Şekil 1 — Dizine eklenme teşhisinde bir URL seçilir, durum incelenir ve düzeltme doğrulanır.</figcaption>
+          </figure>
+          <aside class="blog-note">
+            <p class="blog-label">Bilmeniz iyi olur</p>
+            <p>Dizindeki kayıt son işlenen sürümü, canlı test ise mevcut erişimi gösterir. İkisini birlikte okuyun.</p>
+          </aside>
+        </section>
+        <section aria-labelledby="url-denetimi">
+          <h2 id="url-denetimi">Search Console’da dizine ekleme durumu nasıl kontrol edilir?</h2>
+          <p>Search Console’da doğru mülkü açın. Arama çubuğuna görünmesini istediğiniz sayfanın tam adresini yapıştırın. <code>https</code>, <code>www</code> ve sondaki eğik çizgi dahil, sitede bağlantı verdiğiniz sürümü kullanın. Benzer iki adresin sonucu farklı olabilir.</p>
+          <ol>
+            <li><strong>Dizin durumunu okuyun.</strong> Google’ın son taramada gördüğü sürümü inceleyin. Sayfa dizinde değilse rapordaki nedeni, son tarama bilgisini ve varsa seçilen canonical adresi kaydedin.</li>
+            <li><strong>Canlı URL’yi test edin.</strong> Google’ın sayfayı şu anda alıp alamadığını ve dizine eklemeye izin verilip verilmediğini kontrol edin. Canlı testin başarılı olması, sayfanın zaten dizinde olduğu anlamına gelmez.</li>
+            <li><strong>Sonuçları yan yana koyun.</strong> Eski kayıtta engel görünüyor, canlı testte görünmüyorsa düzeltme henüz Google’ın dizin bilgisine yansımamış olabilir. Her iki görünümde de engel varsa önceliğiniz bu engeli kaldırmaktır.</li>
+          </ol>
+          <p>Mümkünse aynı şablonu kullanan başka bir adresi de denetleyin. Biri dizindeyken diğeri engelliyse farkı o sayfanın ayarlarında veya iç bağlantılarında arayın. İkisinde de aynı hata varsa tema, yayın ayarları veya sunucu yapılandırması daha iyi bir başlangıç noktasıdır.</p>
+          <p>Alanların ne anlama geldiğini <a href="#kaynak-1">Google’ın URL denetimi rehberinde</a> <sup><a href="#kaynak-1" aria-label="Kaynak 1">[1]</a></sup> inceleyebilirsiniz.</p>
+          <figure class="blog-figure">
+            <ul class="blog-diagram-checks">
+              <li><span aria-hidden="true">✓</span> Sayfanın açıldığını doğrulayın.</li>
+              <li><span aria-hidden="true">✓</span> Tarama ve noindex durumunu okuyun.</li>
+              <li><span aria-hidden="true">✓</span> Tercih edilen URL’yi karşılaştırın.</li>
+              <li><span aria-hidden="true">✓</span> İç bağlantıları ve haritayı kontrol edin.</li>
+            </ul>
+            <figcaption>Şekil 2 — Sayfa düzeyindeki inceleme sırası. Şema, belirli bir sitenin test sonucu değildir.</figcaption>
+          </figure>
+          <aside class="blog-note">
+            <p class="blog-label">Genel kural</p>
+            <p>Bir sorun birden fazla sayfada görünüyorsa ortak şablonu inceleyin. Düzeltmeyi örnek URL’lerde yeniden doğrulayın.</p>
+          </aside>
+        </section>
+        <section aria-labelledby="tarama-ve-noindex">
+          <h2 id="tarama-ve-noindex">Noindex veya robots.txt sayfamın görünmesini engelliyor mu?</h2>
+          <p>Yayındaki bir sayfa için önce adresin gerçekten açıldığını doğrulayın. Gizli bir tarayıcı penceresinde sayfaya gidin. Oturum açma ekranına, bakım ekranına veya alakasız bir adrese yönlendiriliyorsanız Google da beklediğiniz içeriğe ulaşamayabilir. Search Console’daki sayfa alma sonucu, bağlantı hataları ve sunucu sorunları için başlangıç noktasıdır.</p>
+          <p><code>noindex</code> sayfanın dizine alınmamasını söyleyen bir yönergedir. HTML’deki robots meta etiketinde veya sunucunun gönderdiği <code>X-Robots-Tag</code> başlığında bulunabilir. Test ortamından canlıya geçerken bu ayar kopyalanmış olabilir. Sayfa aramalara açık olmalıysa yönergeyi üreten ayarı bulun, düzeltin ve canlı URL’yi yeniden test edin.</p>
+          <p><code>robots.txt</code> ise tarama erişimini yönetir. Bir adresin taranmasını engellerseniz Google o adresin içeriğindeki <code>noindex</code> yönergesini okuyamaz. Örneğin tüm hizmet sayfalarını engelleyen bir kural bulursanız önce kuralın kapsamını belirleyin. Yalnızca herkese açık ve taranmasını istediğiniz adreslere erişimi açın.</p>
+          <p>Sayfanın hata mesajı gösterdiği hâlde sunucunun başarılı yanıt verdiği durumlara da dikkat edin. Böyle bir sayfa Search Console’da <em>soft 404</em> olarak raporlanabilir. URL yayında kalacaksa gerçek içeriğini geri getirin. Kalıcı olarak kaldırılmışsa uygun hata durumunu döndürün. Aynı içeriğin yeni bir adresi varsa kullanıcıyı doğrudan o adrese yönlendirin.</p>
+          <p>Yönergenin nasıl okunduğunu <a href="#kaynak-2">Google’ın noindex belgelerinden</a> <sup><a href="#kaynak-2" aria-label="Kaynak 2">[2]</a></sup> doğrulayabilirsiniz.</p>
+        </section>
+        <section aria-labelledby="canonical">
+          <h2 id="canonical">Google neden başka bir adresi dizine ekliyor?</h2>
+          <p>Canonical, benzer URL’ler arasında hangi adresi tercih ettiğinizi gösterir. Örneğin aynı sayfa hem sade bir adresle hem de kampanya parametresi eklenmiş bir adresle açılabilir. Google, bu adresleri aynı içeriğin sürümleri olarak bir araya getirip birini seçebilir.</p>
+          <p>URL Denetimi’nde sizin belirttiğiniz adresi Google’ın seçtiği adresle karşılaştırın. Google istediğiniz sürümü seçtiyse diğer sürümün dizinde olmaması beklenen bir sonuç olabilir. Google eski veya ilgisiz bir adresi seçiyorsa sayfa şablonundaki canonical etiketini, yönlendirmeleri, site haritasını ve iç bağlantıları birlikte inceleyin. Hepsi aynı tercih edilen adrese işaret etmeli.</p>
+          <p>İki sayfanın farklı aramalara yanıt vermesini istiyorsanız ayrımı sayfanın içeriğinde gösterin. Örneğin farklı hizmetlerin teslim kapsamları ve sık sorulan soruları da farklı olmalı. Yalnızca başlığı değiştirip aynı gövde metnini kullanmak, ziyaretçiye hangi sayfayı seçmesi gerektiğini anlatmaz.</p>
+          <p><a href="#kaynak-3">Google’ın yinelenen URL ve canonical rehberi</a> <sup><a href="#kaynak-3" aria-label="Kaynak 3">[3]</a></sup>, tercih sinyallerini nasıl uyumlu tutabileceğinizi açıklar.</p>
+        </section>
+        <section aria-labelledby="dizin-raporu">
+          <h2 id="dizin-raporu">Google sayfamı keşfetti veya taradı ama neden dizine eklemedi?</h2>
+          <p>Sayfa Dizine Ekleme raporunda benzer görünen iki durum farklı bir başlangıç noktası verir. Google sayfayı keşfettiyse adresi biliyordur. Taradıysa sayfayı almaya çalışmıştır. Her iki durumda da durum adını bir teşhis sonucu olarak kullanın ve önemli URL’leri tek tek inceleyin.</p>
+          <div class="blog-table" role="region" aria-label="Karşılaştırma tablosu" tabindex="0">
+            <table>
+              <caption>Search Console’da dizine ekleme durumuna göre ilk kontrol</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Durum</th>
+                  <th scope="col">Önce neye bakılır?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Keşfedildi, şu anda dizine eklenmiş değil</th>
+                  <td>Sayfa ilgili bir menüden, hizmet sayfasından veya rehberden erişilebilir mi? Site haritasındaki adres doğrudan açılıyor mu?</td>
+                </tr>
+                <tr>
+                  <th scope="row">Tarandı, şu anda dizine eklenmiş değil</th>
+                  <td>Google’ın aldığı sayfa tam içeriği gösteriyor mu? Benzer bir sayfa aynı soruyu zaten yanıtlıyor mu?</td>
+                </tr>
+                <tr>
+                  <th scope="row">Google başka bir canonical seçti</th>
+                  <td>Sayfa etiketi, iç bağlantılar, yönlendirmeler ve site haritası aynı sürümü işaret ediyor mu?</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Bir sayfaya sadece XML dosyasından ulaşılabiliyorsa, onu konuyla ilgili bir sayfadan anlamlı bir bağlantıyla erişilebilir yapın. Örneğin bir hizmet rehberinden fiyatlandırma veya teslim sürecini anlatan sayfaya bağlantı verin. Bağlantı metni, ziyaretçiye tıkladığında ne bulacağını söylesin.</p>
+          <p>Sayfa taranmışsa önce gerçekten kendi başına yararlı bir cevap verip vermediğini değerlendirin. Hizmet sayfasında kapsamı, kime uygun olduğunu ve sonraki adımı açıklayın. Birden fazla sayfa aynı ihtiyacı karşılıyorsa hangisinin kapsamlı bir cevap verdiğini belirleyin. Birleştirme kararı alırsanız eski adresleri ve ilgili iç bağlantıları da ele alın.</p>
+          <p>Sorunun site geneline yayılıp yayılmadığını <a href="#kaynak-4">Google’ın Sayfa Dizine Ekleme raporu rehberiyle</a> <sup><a href="#kaynak-4" aria-label="Kaynak 4">[4]</a></sup> kontrol edin.</p>
+        </section>
+        <section aria-labelledby="dizine-ekleme">
+          <h2 id="dizine-ekleme">Dizine ekleme isteği ne zaman gönderilir?</h2>
+          <p>Dizine ekleme isteğini yeni ve önemli bir sayfa yayınladığınızda veya saptadığınız engeli kaldırdıktan sonra kullanın. Önce canlı testle değişikliği kontrol edin. Ardından URL Denetimi ekranından isteği gönderin. Aynı adresi tekrar tekrar göndermek yerine neyi değiştirdiğinizi ve kontrol tarihini kaydedin.</p>
+          <p>Birden fazla sayfa yayınladıysanız site haritasını güncelleyin. Haritada dizine girmesini istediğiniz, doğrudan açılan ve tercih edilen adresler yer alsın. Sitenizde bu adreslere düzenli iç bağlantılar da verin. Bir site haritası Google’a keşif konusunda yardımcı olur. Dizine eklenme veya sıralama garantisi vermez.</p>
+          <p>Örneğin site yenilemesinden sonra eski hizmet adresi açılıyor ama yeni adres sonuçlarda görünmüyorsa iki adresi de kontrol edin. Eşdeğer içerik taşındıysa eski adresin yeni adrese yönlendirdiğini doğrulayın. Menü ve hizmet bağlantılarını doğrudan yeni adrese verin. Site haritasında da aynı adresi kullanın. Sonra yeni URL’nin canlı test sonucunu ve Google’ın seçtiği sürümü kaydedin.</p>
+          <p>Takibi bir çalışma notuyla sadeleştirebilirsiniz. İncelenen URL’yi, ilk bulguyu, yapılan değişikliği ve son kontrolü aynı satırda tutun. Farklı sayfalarda aynı bulgu tekrar ediyorsa her URL’yi tek tek düzenlemeden önce sorunun şablondan gelip gelmediğini kontrol edin. Böylece yeniden denetimde hangi değişikliğin sonucunu değerlendirdiğiniz açık kalır.</p>
+          <p>Son kontrolünüzde aynı adresi yeniden denetleyin. Dizin durumu değiştiyse hangi sürümün seçildiğine bakın. Sayfa dizindeyse asıl soruya dönün: Doğru sorgu için doğru sayfayı mı hazırladınız? Gösterim verilerini sayfa bazında karşılaştırın. Dizin engeli devam ediyorsa ek istek göndermeden önce rapordaki nedeni yeniden değerlendirin.</p>
+          <p>Süreçle ilgili beklentileri <a href="#kaynak-5">Google’ın tarama ve dizine ekleme açıklamalarından</a> <sup><a href="#kaynak-5" aria-label="Kaynak 5">[5]</a></sup> inceleyebilirsiniz.</p>
+        </section>
+        <section aria-labelledby="kontrol-listesi">
+          <h2 id="kontrol-listesi">Kısa kontrol listesi</h2>
+          <ul class="checks">
+            <li>Tercih ettiğiniz URL’yi doğru Search Console mülkünde denetleyin.</li>
+            <li>Dizindeki kayıtla canlı URL testini karşılaştırın.</li>
+            <li>Tarama iznini, sunucu yanıtını ve <code>noindex</code> yönergesini kontrol edin.</li>
+            <li>Canonical, site haritası ve iç bağlantıları aynı adreste birleştirin.</li>
+            <li>Düzeltmeyi doğruladıktan sonra gerekiyorsa dizine ekleme isteği gönderin.</li>
+            <li>Sayfa dizindeyse hedef sorgu için gösterimleri değerlendirin.</li>
+          </ul>
+          <p><a href="/hizmetler/teknik-seo/">Teknik SEO hizmetinde tarama ve dizine ekleme denetiminin kapsamını</a> inceleyin.</p>
+        </section>
+        <section class="blog-faq" aria-labelledby="sik-sorulan-sorular">
+          <h2 id="sik-sorulan-sorular">Sık sorulan sorular</h2>
+          <h3>Sayfam dizindeyse neden hedef kelimede görünmüyor?</h3>
+          <p>Dizine eklenmek, her sorguda görünmeyi garanti etmez. Search Console’da sayfayı ve hedef sorguyu birlikte filtreleyin. İçeriğin o sorguya hangi yanıtı verdiğini inceleyin.</p>
+          <h3>Canlı test başarılıysa sayfam kesin dizinde mi?</h3>
+          <p>Canlı test mevcut sayfanın erişimini değerlendirir. Dizinde olup olmadığını URL Denetimi’nin dizindeki kayıt bölümünden kontrol edin. Başarılı canlı test tek başına dizin garantisi vermez.</p>
+          <h3>robots.txt engelini kaldırınca noindex de kalkar mı?</h3>
+          <p>robots.txt ve noindex farklı ayarlardır. Taramayı açtıktan sonra yayındaki sayfanın robots meta etiketini ve X-Robots-Tag başlığını ayrıca kontrol edin.</p>
+          <h3>Google farklı bir canonical seçerse ne yapmalısınız?</h3>
+          <p>Önce iki adresin aynı içeriği sunup sunmadığını kontrol edin. Tercih ettiğiniz URL’yi site haritası, iç bağlantılar ve canonical bildirimi boyunca tutarlı kullanın.</p>
+          <h3>Dizine ekleme isteğini ne zaman göndermelisiniz?</h3>
+          <p>İlgili sorunu düzelttikten ve canlı sayfayı kontrol ettikten sonra istek gönderebilirsiniz. Sonucu daha sonra URL Denetimi’nden izleyin. Aynı isteği yinelemek yerine durumun değişip değişmediğini kaydedin.</p>
+        </section>
+        <section aria-labelledby="sonuc">
+          <h2 id="sonuc">Sonuç</h2>
+          <p>Önce sayfanın dizin durumunu ve mevcut erişimini ayırın. Tarama engeli, noindex veya tercih edilen URL sorununu bulduğunuzda aynı sayfada düzeltmeyi doğrulayın. Sayfa dizindeyse görünürlüğü hedef sorgular üzerinden izleyin.</p>
+          <p><strong>İlk olarak hangi sayfayı düzeltmeniz gerektiğini birlikte belirleyelim.</strong></p>
+          <p>Görünmesini istediğiniz adresi ve varsa Search Console’daki durum mesajını paylaşın. <a href="/seo-analizi/">Ücretsiz SEO analizi talep edin</a>.</p>
+          <aside class="blog-cta">
+            <p>Sitenizde bu hatalardan hangileri var? Ücretsiz analizde birlikte bakalım.</p>
+            <div class="actions">
+            <a class="btn btn--primary" href="/seo-analizi/">Ücretsiz SEO analizi</a><a href="/iletisim/">Bize yazın</a></div>
+          </aside>
+        </section>
+        <section class="blog-references" aria-labelledby="kaynaklar">
+          <h2 id="kaynaklar">Kaynaklar</h2>
+          <details>
+            <summary>Kaynaklar (5)</summary>
+            <ol>
+              <li id="kaynak-1"><a href="https://support.google.com/webmasters/answer/12482179">Google’ın URL denetimi rehberinde</a></li>
+              <li id="kaynak-2"><a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing">Google’ın noindex belgelerinden</a></li>
+              <li id="kaynak-3"><a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls">Google’ın yinelenen URL ve canonical rehberi</a></li>
+              <li id="kaynak-4"><a href="https://support.google.com/webmasters/answer/10264824">Google’ın Sayfa Dizine Ekleme raporu rehberiyle</a></li>
+              <li id="kaynak-5"><a href="https://developers.google.com/search/help/crawling-index-faq">Google’ın tarama ve dizine ekleme açıklamalarından</a></li>
+            </ol>
+          </details>
+        </section>
+        <aside class="blog-update">
+          <p><strong>Son güncelleme: <time datetime="2026-11-20">20 Kasım 2026</time></strong></p>
+          <p>Bu içerik genel bilgilendirme amaçlıdır; her sitenin durumu farklıdır.</p>
+        <a class="btn btn--primary" href="/seo-analizi/">Ücretsiz SEO analizi</a></aside>
+        <section aria-labelledby="benzer-yazilar">
+          <h2 id="benzer-yazilar">Benzer yazılar</h2>
+          <div class="blog-related">
+            <article class="blog-related-card">
+              <a href="/blog/seo-hatalari/">
+              <img src="../../assets/blog/seo-hatalari.png" width="1200" height="630" loading="lazy" alt="SEO&#x27;da en sık yapılan 5 hata ve çözümü">
+              <span class="chip">Teknik SEO</span>
+              <h3>SEO&#x27;da en sık yapılan 5 hata ve çözümü</h3>
+            </a><time datetime="2026-11-17">17 Kasım 2026</time></article>
+            <article class="blog-related-card">
+              <a href="/blog/seo-firmasi-nasil-secilir/">
+              <img src="../../assets/blog/seo-firmasi-nasil-secilir.png" width="1200" height="630" loading="lazy" alt="SEO firması nasıl seçilir? 12 maddelik kontrol listesi">
+              <span class="chip">SEO rehberi</span>
+              <h3>SEO firması nasıl seçilir? 12 maddelik kontrol listesi</h3>
+            </a><time datetime="2026-11-17">17 Kasım 2026</time></article>
+            <article class="blog-related-card">
+              <a href="/blog/geo-nedir/">
+              <img src="../../assets/blog/geo-nedir.png" width="1200" height="630" loading="lazy" alt="GEO nedir? SEO ile farkı ne?">
+              <span class="chip">GEO</span>
+              <h3>GEO nedir? SEO ile farkı ne?</h3>
+            </a><time datetime="2026-11-18">18 Kasım 2026</time></article>
+          </div>
+        </section>
+        <aside class="blog-author" aria-label="Yazar hakkında">
+          <img src="../../assets/logo.svg" width="64" height="64" alt="" loading="lazy">
+          <div>
+            <p><strong>Cafer İhsan Arpacı</strong></p>
+            <p class="blog-author-role">Kurucu, eniyiseofirması · SEO ve GEO Danışmanı</p>
+            <p>Cafer İhsan Arpacı, eniyiseofirması’nın kurucusudur. İşletme sahipleri için SEO ve GEO konularını anlaşılır uygulama adımlarıyla ele alır.</p>
+          <a href="/hakkimizda/">Hakkımızda</a></div>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="logo" href="/" aria-label="eniyiseofirması ana sayfa"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="currentColor"/><circle cx="28" cy="28" r="15" fill="none" stroke="#C8F05A" stroke-width="6"/><line x1="39.5" y1="39.5" x2="50" y2="50" stroke="#C8F05A" stroke-width="7" stroke-linecap="round"/><polyline points="24.5,23 29.5,19.5 29.5,36" fill="none" stroke="#C8F05A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>eniyi</b>seofirması</span></a>
+          <p>Birinci sayfa yetmez. Birinci sıra.</p>
+          <p class="site-footer__meta">SEO · GEO · Web · Performans Pazarlaması</p>
+        </div>
+        <div>
+          <h2>Hizmetler</h2>
+          <ul>
+          <li><a href="/hizmetler/teknik-seo/">Teknik SEO</a></li>
+          <li><a href="/hizmetler/yerel-seo/">Yerel SEO</a></li>
+          <li><a href="/hizmetler/geo-yapay-zeka-seo/">GEO (Yapay zekâ SEO)</a></li>
+          <li><a href="/hizmetler/seo-icerik/">SEO içerik</a></li>
+          <li><a href="/hizmetler/seo-uyumlu-web-tasarim/">SEO uyumlu web tasarım</a></li>
+          <li><a href="/sektorler/dis-klinigi-seo/">Diş kliniği SEO</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Kurumsal</h2>
+          <ul>
+          <li><a href="/nasil-calisiyoruz/">Süreç</a></li>
+          <li><a href="/hakkimizda/">Hakkımızda</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/iletisim/">İletişim</a></li>
+          <li><a href="/sss/">Sık sorulan sorular</a></li>
+          <li><a href="/seo-analizi/">Ücretsiz SEO analizi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>İletişim</h2>
+          <address>
+            <ul>
+              <li><a href="mailto:info@eniyiseofirmasi.com">info@eniyiseofirmasi.com</a></li>
+              <li><a href="/iletisim/">İletişim sayfası</a></li>
+            </ul>
+          </address>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> eniyiseofirması</p>
+        <ul>
+          <li><a href="/gizlilik-politikasi/">Gizlilik politikası</a></li>
+          <li><a href="/kvkk-aydinlatma-metni/">KVKK aydınlatma metni</a></li>
+        </ul>
+        <p>by caferihsan.co</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

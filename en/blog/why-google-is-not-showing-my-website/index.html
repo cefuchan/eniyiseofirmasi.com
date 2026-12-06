@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why is Google not showing my website? An indexing guide</title>
+  <meta name="description" content="Check your indexing status in Search Console and diagnose noindex directives, crawling problems and canonical issues step by step.">
+  <link rel="canonical" href="https://eniyiseofirmasi.com/en/blog/why-google-is-not-showing-my-website/">
+  <meta name="theme-color" content="#0F1115">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="eniyiseofirması">
+  <meta property="og:title" content="Why is Google not showing my website? An indexing guide">
+  <meta property="og:description" content="Check your indexing status in Search Console and diagnose noindex directives, crawling problems and canonical issues step by step.">
+  <meta property="og:url" content="https://eniyiseofirmasi.com/en/blog/why-google-is-not-showing-my-website/">
+  <meta property="og:image" content="https://eniyiseofirmasi.com/assets/en/google-sitemi-gostermiyor.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Why is Google not showing my website? An indexing guide">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Why is Google not showing my website? An indexing guide">
+  <meta name="twitter:description" content="Check your indexing status in Search Console and diagnose noindex directives, crawling problems and canonical issues step by step.">
+  <meta name="twitter:image" content="https://eniyiseofirmasi.com/assets/en/google-sitemi-gostermiyor.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <script src="../../../assets/site.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://eniyiseofirmasi.com/en/blog/why-google-is-not-showing-my-website/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://eniyiseofirmasi.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://eniyiseofirmasi.com/en/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Why is Google not showing my website?",
+          "item": "https://eniyiseofirmasi.com/en/blog/why-google-is-not-showing-my-website/"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://eniyiseofirmasi.com/en/blog/why-google-is-not-showing-my-website/#article",
+      "headline": "Why is Google not showing my website? An indexing guide",
+      "description": "Check your indexing status in Search Console and diagnose noindex directives, crawling problems and canonical issues step by step.",
+      "datePublished": "2026-11-18",
+      "dateModified": "2026-11-20",
+      "author": {
+        "@type": "Person",
+        "name": "Cafer İhsan Arpacı",
+        "url": "https://eniyiseofirmasi.com/en/about/"
+      },
+      "publisher": {
+        "@id": "https://eniyiseofirmasi.com/#org"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://eniyiseofirmasi.com/en/blog/why-google-is-not-showing-my-website/",
+        "isPartOf": {
+          "@id": "https://eniyiseofirmasi.com/#website"
+        }
+      },
+      "inLanguage": "en",
+      "image": "https://eniyiseofirmasi.com/assets/en/google-sitemi-gostermiyor.png",
+      "citation": [
+        "https://support.google.com/webmasters/answer/12482179",
+        "https://developers.google.com/search/docs/crawling-indexing/block-indexing",
+        "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+        "https://support.google.com/webmasters/answer/10264824",
+        "https://developers.google.com/search/help/crawling-index-faq"
+      ],
+      "timeRequired": "PT9M"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://eniyiseofirmasi.com/en/blog/why-google-is-not-showing-my-website/#sss",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is an indexed page missing for my target keyword?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Indexing does not guarantee visibility for every query. Filter Search Console by both page and target query, then examine how the content answers it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a successful live test prove my page is indexed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The live test assesses current access. Check the indexed record in URL Inspection for indexing status. A successful live test alone provides no indexing guarantee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does removing a robots.txt block also remove noindex?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "These are separate settings. After allowing crawling, check the live page’s robots meta tag and X-Robots-Tag header separately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should you do if Google selects a different canonical?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "First check whether both URLs serve equivalent content. Use the preferred URL consistently in the sitemap, internal links and canonical declaration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should you submit an indexing request?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Submit after fixing the relevant issue and checking the live page. Monitor the result in URL Inspection later. Record status changes instead of repeating the same request."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <!-- language-alternates -->
+  <link rel="alternate" hreflang="tr" href="https://eniyiseofirmasi.com/blog/google-sitemi-gostermiyor/">
+  <link rel="alternate" hreflang="en" href="https://eniyiseofirmasi.com/en/blog/why-google-is-not-showing-my-website/">
+  <link rel="alternate" hreflang="x-default" href="https://eniyiseofirmasi.com/blog/google-sitemi-gostermiyor/">
+  <!-- /language-alternates -->
+</head>
+<body class="sub">
+  <header>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="logo" href="/en/" aria-label="eniyiseofirması home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="currentColor"/><circle cx="28" cy="28" r="15" fill="none" stroke="#C8F05A" stroke-width="6"/><line x1="39.5" y1="39.5" x2="50" y2="50" stroke="#C8F05A" stroke-width="7" stroke-linecap="round"/><polyline points="24.5,23 29.5,19.5 29.5,36" fill="none" stroke="#C8F05A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>eniyi</b>seofirması</span></a>
+      <div class="nav__links">
+      <a href="/en/services/">Services</a>
+      <a href="/en/process/">Our process</a>
+      <a href="/en/blog/" aria-current="location">Blog</a>
+      <a href="/en/about/">About us</a>
+      <a href="/en/contact/">Contact</a>
+      </div>
+      <a class="nav__cta" href="/en/free-seo-audit/">Free audit</a>
+      <div class="language-switch" role="group" aria-label="Language"><a href="/blog/google-sitemi-gostermiyor/" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a><a href="/en/blog/why-google-is-not-showing-my-website/" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a></div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"></button>
+    </nav>
+    <nav id="menu" aria-label="Mobile navigation" hidden>
+      <ul>
+          <li><a href="/en/services/">Services</a></li>
+          <li><a href="/en/process/">Our process</a></li>
+          <li><a href="/en/blog/" aria-current="location">Blog</a></li>
+          <li><a href="/en/about/">About us</a></li>
+          <li><a href="/en/contact/">Contact</a></li>
+      </ul>
+      <a class="btn btn--primary" href="/en/free-seo-audit/">Free audit</a>
+    </nav>
+  </header>
+    <main id="icerik" class="blog-post">
+    <article class="blog-post-inner" aria-labelledby="yazi-baslik">
+      <header class="blog-header">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/en/">Home</a></li>
+            <li><a href="/en/blog/">Blog</a></li>
+            <li><span aria-current="page">Indexing guide</span></li>
+          </ol>
+        </nav>
+        <div class="blog-chips">
+        <span class="chip">Technical SEO</span></div>
+        <h1 id="yazi-baslik">Why is Google not showing my website? An indexing guide</h1>
+        <p class="blog-meta"><span>Author: <a href="/en/about/">Cafer İhsan Arpacı</a></span><span>Published: <time datetime="2026-11-18">18 November 2026</time></span><span>Last updated: <time datetime="2026-11-20">20 November 2026</time></span><span>9 min read</span></p>
+      </header>
+      <img class="blog-cover" src="../../../assets/en/google-sitemi-gostermiyor.png" width="1200" height="630" alt="Why is Google not showing my website? An indexing guide" fetchpriority="high">
+      <div class="prose blog-prose">
+        <aside class="blog-review" aria-label="Expert review">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="m8 12 3 3 5-6" stroke="currentColor" stroke-width="1.5"/></svg>
+          <p>Expert review: <a href="/en/about/">Cafer İhsan Arpacı</a> · SEO and GEO Consultant · Reviewed: <time datetime="2026-11-20">20 November 2026</time></p>
+        </aside>
+        <aside class="blog-answer" aria-label="Short answer">
+          <p class="blog-label">SHORT ANSWER</p>
+          <p>If Google is not showing your website, enter the exact URL in Search Console’s URL Inspection tool. If it is not indexed, check crawling, noindex and canonical status. If it is indexed, use the Performance report to review the queries generating impressions. <sup><a href="#kaynak-1" aria-label="Source 1">[1]</a></sup></p>
+        </aside>
+        <p>A visibility problem may affect one URL or a shared page template. Begin diagnosis with the exact address of an important page.</p>
+        <p>This guide explains indexed records versus live tests, crawling barriers and preferred URLs. Recheck the same address after every fix.</p>
+        <nav class="callout blog-toc" aria-label="In this article">
+          <p class="blog-label">In this article</p>
+          <ol>
+            <li><a href="#dizin-durumu">My website is missing from Google: is the page indexed?</a></li>
+            <li><a href="#url-denetimi">How do you check indexing status in Search Console?</a></li>
+            <li><a href="#tarama-ve-noindex">Are noindex or robots.txt preventing visibility?</a></li>
+            <li><a href="#canonical">Why is Google indexing a different URL?</a></li>
+            <li><a href="#dizin-raporu">Why has Google discovered or crawled a page without indexing it?</a></li>
+            <li><a href="#dizine-ekleme">When should you request indexing?</a></li>
+            <li><a href="#kontrol-listesi">Quick checklist</a></li>
+            <li><a href="#sik-sorulan-sorular">Frequently asked questions</a></li>
+            <li><a href="#sonuc">Conclusion</a></li>
+            <li><a href="#kaynaklar">Sources</a></li>
+            <li><a href="#benzer-yazilar">Related articles</a></li>
+          </ol>
+        </nav>
+        <section aria-labelledby="dizin-durumu">
+          <h2 id="dizin-durumu">My website is missing from Google: is the page indexed?</h2>
+          <p>Define the scope first. Is the home page missing, a new service page absent, or a page visible for your brand but not its target search? Starting with one important URL helps determine whether the issue is page-specific.</p>
+          <p>Google discovers a URL and attempts to crawl it, then evaluates its content and decides whether to index it. Which searches show an indexed page depends on the query. A friend failing to find your page on their phone does not by itself demonstrate an indexing problem.</p>
+          <p>Trying the full page address or a <code>site:</code> query can offer an initial clue. Use URL Inspection for diagnosis. If the page is indexed, filter the Performance report by page and target query. Impressions mean Google showed it within that report’s scope. Test brand and customer service queries separately.</p>
+          <figure class="blog-figure">
+            <ol class="blog-flow">
+              <li><strong>Choose the URL</strong><span>Begin with one address.</span></li>
+              <li><strong>Read the status</strong><span>Separate indexed data from the live test.</span></li>
+              <li><strong>Verify</strong><span>Recheck after the fix.</span></li>
+            </ol>
+            <figcaption>Figure 1 — Indexing diagnosis starts with one URL, examines its status and verifies a correction.</figcaption>
+          </figure>
+          <aside class="blog-note">
+            <p class="blog-label">Good to know</p>
+            <p>The indexed record reflects the last processed version; the live test checks current access. Read them together.</p>
+          </aside>
+        </section>
+        <section aria-labelledby="url-denetimi">
+          <h2 id="url-denetimi">How do you check indexing status in Search Console?</h2>
+          <p>Open the correct Search Console property and paste the full URL into the inspection bar. Use the linked version, including <code>https</code>, <code>www</code> and the trailing slash. Two similar addresses can have different results.</p>
+          <ol>
+            <li><strong>Read the indexing status.</strong> Review the version Google last crawled. If it is not indexed, record the reported reason, last crawl details and selected canonical URL where available.</li>
+            <li><strong>Test the live URL.</strong> Check whether Google can fetch the page now and whether indexing is allowed. A successful live test does not mean the page is already indexed.</li>
+            <li><strong>Compare the results.</strong> If the old record shows a block but the live test does not, the fix may not yet appear in Google’s indexed information. If both show a block, removing it is the priority.</li>
+          </ol>
+          <p>Inspect another URL using the same template if possible. If one is indexed and the other blocked, compare page settings and internal links. If both show the same error, examine the theme, publishing settings or server configuration.</p>
+          <p>Find explanations of the fields in <a href="#kaynak-1">Google’s URL Inspection guide</a> <sup><a href="#kaynak-1" aria-label="Source 1">[1]</a></sup> .</p>
+          <figure class="blog-figure">
+            <ul class="blog-diagram-checks">
+              <li><span aria-hidden="true">✓</span> Confirm that the page opens.</li>
+              <li><span aria-hidden="true">✓</span> Read crawling and noindex status.</li>
+              <li><span aria-hidden="true">✓</span> Compare preferred URLs.</li>
+              <li><span aria-hidden="true">✓</span> Check internal links and the sitemap.</li>
+            </ul>
+            <figcaption>Figure 2 — The order of page-level checks. This diagram is not a test result from a particular website.</figcaption>
+          </figure>
+          <aside class="blog-note">
+            <p class="blog-label">General rule</p>
+            <p>When several pages show the same issue, review their shared template. Verify the fix again on sample URLs.</p>
+          </aside>
+        </section>
+        <section aria-labelledby="tarama-ve-noindex">
+          <h2 id="tarama-ve-noindex">Are noindex or robots.txt preventing visibility?</h2>
+          <p>First confirm that the public page opens in a private browser window. A sign-in screen, maintenance notice or unrelated redirect may also prevent Google from reaching the expected content. Search Console’s fetch result is a starting point for connection and server issues.</p>
+          <p><code>noindex</code> instructs search engines not to index a page. It can appear in an HTML robots meta tag or the server’s <code>X-Robots-Tag</code> header. A test-site setting may have been copied to production. If the page should be searchable, find and correct the setting responsible, then retest the live URL.</p>
+          <p><code>robots.txt</code> controls crawling access. If you block crawling of a URL, Google cannot read the <code>noindex</code> directive in its content. If a rule blocks every service page, determine its scope first. Allow access only to public URLs you intend to make crawlable.</p>
+          <p>Also check pages showing error messages while returning successful HTTP responses. Search Console may report these as <em>soft 404</em> . Restore genuine content if the URL should remain live, or return the appropriate error status if permanently removed. If equivalent content has moved, redirect users directly to its new address.</p>
+          <p>Verify how the directive works in <a href="#kaynak-2">Google’s noindex documentation</a> <sup><a href="#kaynak-2" aria-label="Source 2">[2]</a></sup> .</p>
+        </section>
+        <section aria-labelledby="canonical">
+          <h2 id="canonical">Why is Google indexing a different URL?</h2>
+          <p>A canonical identifies your preferred address among similar URLs. The same page might open at a clean URL and another with campaign parameters. Google may group these as versions of the same content and select one.</p>
+          <p>Compare your declared canonical with Google’s selected URL in URL Inspection. If Google chose your intended version, the other version not being indexed may be expected. If an old or unrelated URL is selected, review canonical tags, redirects, the sitemap and internal links together. They should consistently point to the preferred address.</p>
+          <p>If two pages should answer different searches, make the distinction clear in the content. Different services should explain their own deliverables and FAQs. Changing only the title while reusing the body does not help visitors choose between them.</p>
+          <p><a href="#kaynak-3">Google’s duplicate URL and canonical guide</a> <sup><a href="#kaynak-3" aria-label="Source 3">[3]</a></sup>explains how to align preference signals.</p>
+        </section>
+        <section aria-labelledby="dizin-raporu">
+          <h2 id="dizin-raporu">Why has Google discovered or crawled a page without indexing it?</h2>
+          <p>Two similar Page Indexing statuses suggest different starting points. “Discovered” means Google knows the URL; “crawled” means it has attempted to fetch the page. Use each status as a diagnostic clue and inspect important URLs individually.</p>
+          <div class="blog-table" role="region" aria-label="Comparison table" tabindex="0">
+            <table>
+              <caption>First checks by Search Console indexing status</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Status</th>
+                  <th scope="col">What should you check first?</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Discovered — currently not indexed</th>
+                  <td>Can visitors reach it from a relevant menu, service page or guide? Does the sitemap URL open directly?</td>
+                </tr>
+                <tr>
+                  <th scope="row">Crawled — currently not indexed</th>
+                  <td>Does the fetched page show its complete content? Does another similar page already answer the same question?</td>
+                </tr>
+                <tr>
+                  <th scope="row">Google chose a different canonical</th>
+                  <td>Do the page tag, internal links, redirects and sitemap point to the same version?</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>If a page is reachable only through XML, add a meaningful link from relevant content. A service guide might link to pricing or delivery details. The link text should tell visitors what they will find.</p>
+          <p>For a crawled page, assess whether it provides a useful, self-contained answer. Explain service scope, audience and the next step. If several pages meet the same need, identify the strongest answer. Address old URLs and internal links when consolidating content.</p>
+          <p>Check whether the issue is sitewide using <a href="#kaynak-4">Google’s Page Indexing report guide</a> <sup><a href="#kaynak-4" aria-label="Source 4">[4]</a></sup> .</p>
+        </section>
+        <section aria-labelledby="dizine-ekleme">
+          <h2 id="dizine-ekleme">When should you request indexing?</h2>
+          <p>Request indexing for an important new page or after removing an identified barrier. Verify the change with a live test first, then submit through URL Inspection. Record the change and date instead of repeatedly submitting the same URL.</p>
+          <p>Update the sitemap when publishing multiple pages. Include preferred, directly accessible URLs that you want indexed, and link to them internally. A sitemap assists discovery; it does not guarantee indexing or ranking.</p>
+          <p>After a redesign, if an old service URL opens but the new one is missing from results, inspect both. If equivalent content moved, verify the redirect. Point menus, service links and the sitemap directly to the new URL, then record its live test result and Google’s selected version.</p>
+          <p>Keep a simple working log with the URL, initial finding, change and latest check on one row. If the same finding recurs, check the template before editing URLs individually. This makes it clear which change you are evaluating later.</p>
+          <p>Reinspect the same URL. If indexing status changes, check which version was selected. Once indexed, return to the main question: does this page answer the intended query? Compare impressions by page. If a block remains, reassess the reported reason before sending another request.</p>
+          <p>Review process expectations in <a href="#kaynak-5">Google’s crawling and indexing explanations</a> <sup><a href="#kaynak-5" aria-label="Source 5">[5]</a></sup> .</p>
+        </section>
+        <section aria-labelledby="kontrol-listesi">
+          <h2 id="kontrol-listesi">Quick checklist</h2>
+          <ul class="checks">
+            <li>Inspect the preferred URL in the correct Search Console property.</li>
+            <li>Compare the indexed record with the live URL test.</li>
+            <li>Check crawling permission, server response and the <code>noindex</code> directive.</li>
+            <li>Align canonical tags, the sitemap and internal links around one URL.</li>
+            <li>After verifying the fix, request indexing if needed.</li>
+            <li>If indexed, assess impressions for the target query.</li>
+          </ul>
+          <p><a href="/en/services/technical-seo/">Explore crawling and indexing audits in our technical SEO service</a> .</p>
+        </section>
+        <section class="blog-faq" aria-labelledby="sik-sorulan-sorular">
+          <h2 id="sik-sorulan-sorular">Frequently asked questions</h2>
+          <h3>Why is an indexed page missing for my target keyword?</h3>
+          <p>Indexing does not guarantee visibility for every query. Filter Search Console by both page and target query, then examine how the content answers it.</p>
+          <h3>Does a successful live test prove my page is indexed?</h3>
+          <p>The live test assesses current access. Check the indexed record in URL Inspection for indexing status. A successful live test alone provides no indexing guarantee.</p>
+          <h3>Does removing a robots.txt block also remove noindex?</h3>
+          <p>These are separate settings. After allowing crawling, check the live page’s robots meta tag and X-Robots-Tag header separately.</p>
+          <h3>What should you do if Google selects a different canonical?</h3>
+          <p>First check whether both URLs serve equivalent content. Use the preferred URL consistently in the sitemap, internal links and canonical declaration.</p>
+          <h3>When should you submit an indexing request?</h3>
+          <p>Submit after fixing the relevant issue and checking the live page. Monitor the result in URL Inspection later. Record status changes instead of repeating the same request.</p>
+        </section>
+        <section aria-labelledby="sonuc">
+          <h2 id="sonuc">Conclusion</h2>
+          <p>Separate indexed status from current access. When you find a crawling, noindex or canonical issue, verify the fix on the same page. Once indexed, track visibility for target queries.</p>
+          <p><strong>Let’s identify which page needs attention first.</strong></p>
+          <p>Share the URL you want visible and any Search Console status message. <a href="/en/free-seo-audit/">Request a free SEO audit</a>.</p>
+          <aside class="blog-cta">
+            <p>Which of these issues affect your website? Let’s check in a free audit.</p>
+            <div class="actions">
+            <a class="btn btn--primary" href="/en/free-seo-audit/">Free SEO audit</a><a href="/en/contact/">Get in touch</a></div>
+          </aside>
+        </section>
+        <section class="blog-references" aria-labelledby="kaynaklar">
+          <h2 id="kaynaklar">Sources</h2>
+          <details>
+            <summary>Sources (5)</summary>
+            <ol>
+              <li id="kaynak-1"><a href="https://support.google.com/webmasters/answer/12482179">Google’s URL Inspection guide</a></li>
+              <li id="kaynak-2"><a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing">Google’s noindex documentation</a></li>
+              <li id="kaynak-3"><a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls">Google’s duplicate URL and canonical guide</a></li>
+              <li id="kaynak-4"><a href="https://support.google.com/webmasters/answer/10264824">Google’s Page Indexing report guide</a></li>
+              <li id="kaynak-5"><a href="https://developers.google.com/search/help/crawling-index-faq">Google’s crawling and indexing explanations</a></li>
+            </ol>
+          </details>
+        </section>
+        <aside class="blog-update">
+          <p><strong>Last updated: <time datetime="2026-11-20">20 November 2026</time></strong></p>
+          <p>This content is general information; every website’s circumstances differ.</p>
+        <a class="btn btn--primary" href="/en/free-seo-audit/">Free SEO audit</a></aside>
+        <section aria-labelledby="benzer-yazilar">
+          <h2 id="benzer-yazilar">Related articles</h2>
+          <div class="blog-related">
+            <article class="blog-related-card">
+              <a href="/en/blog/common-seo-mistakes/">
+              <img src="../../../assets/en/seo-hatalari.png" width="1200" height="630" loading="lazy" alt="The 5 most common SEO mistakes and how to fix them">
+              <span class="chip">Technical SEO</span>
+              <h3>The 5 most common SEO mistakes and how to fix them</h3>
+            </a><time datetime="2026-11-17">17 November 2026</time></article>
+            <article class="blog-related-card">
+              <a href="/en/blog/how-to-choose-an-seo-agency/">
+              <img src="../../../assets/en/seo-firmasi-nasil-secilir.png" width="1200" height="630" loading="lazy" alt="How to choose an SEO agency: a 12-point checklist">
+              <span class="chip">SEO guide</span>
+              <h3>How to choose an SEO agency: a 12-point checklist</h3>
+            </a><time datetime="2026-11-17">17 November 2026</time></article>
+            <article class="blog-related-card">
+              <a href="/en/blog/what-is-geo/">
+              <img src="../../../assets/en/geo-nedir.png" width="1200" height="630" loading="lazy" alt="What is GEO? How does it differ from SEO?">
+              <span class="chip">GEO</span>
+              <h3>What is GEO? How does it differ from SEO?</h3>
+            </a><time datetime="2026-11-18">18 November 2026</time></article>
+          </div>
+        </section>
+        <aside class="blog-author" aria-label="About the author">
+          <img src="../../../assets/logo.svg" width="64" height="64" alt="" loading="lazy">
+          <div>
+            <p><strong>Cafer İhsan Arpacı</strong></p>
+            <p class="blog-author-role">Founder, eniyiseofirması · SEO and GEO Consultant</p>
+            <p>Cafer İhsan Arpacı founded eniyiseofirması. He explains SEO and GEO through clear, practical steps for business owners.</p>
+          <a href="/en/about/">About us</a></div>
+        </aside>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="logo" href="/en/" aria-label="eniyiseofirması home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="currentColor"/><circle cx="28" cy="28" r="15" fill="none" stroke="#C8F05A" stroke-width="6"/><line x1="39.5" y1="39.5" x2="50" y2="50" stroke="#C8F05A" stroke-width="7" stroke-linecap="round"/><polyline points="24.5,23 29.5,19.5 29.5,36" fill="none" stroke="#C8F05A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>eniyi</b>seofirması</span></a>
+          <p>Beyond page one. Aim for first place.</p>
+          <p class="site-footer__meta">SEO · GEO · Web · Performance Marketing</p>
+        </div>
+        <div>
+          <h2>Services</h2>
+          <ul>
+          <li><a href="/en/services/technical-seo/">Technical SEO</a></li>
+          <li><a href="/en/services/local-seo/">Local SEO</a></li>
+          <li><a href="/en/services/geo-ai-search/">GEO (AI search optimization)</a></li>
+          <li><a href="/en/services/seo-content/">SEO content</a></li>
+          <li><a href="/en/services/seo-web-design/">SEO-friendly web design</a></li>
+          <li><a href="/en/industries/dental-clinic-seo/">Dental clinic SEO</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+          <li><a href="/en/process/">Our process</a></li>
+          <li><a href="/en/about/">About us</a></li>
+          <li><a href="/en/blog/">Blog</a></li>
+          <li><a href="/en/contact/">Contact</a></li>
+          <li><a href="/en/faq/">Frequently asked questions</a></li>
+          <li><a href="/en/free-seo-audit/">Free SEO audit</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <address>
+            <ul>
+              <li><a href="mailto:info@eniyiseofirmasi.com">info@eniyiseofirmasi.com</a></li>
+              <li><a href="/en/contact/">Contact page</a></li>
+            </ul>
+          </address>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> eniyiseofirması</p>
+        <ul>
+          <li><a href="/en/privacy-policy/">Privacy policy</a></li>
+          <li><a href="/en/personal-data-notice/">Personal data notice</a></li>
+        </ul>
+        <p>by caferihsan.co</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
