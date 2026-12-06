@@ -20,7 +20,7 @@ Static Turkish website for "eniyiseofirması" (domain eniyiseofirmasi.com), an S
 - `<html lang="tr">`, inline script adding class `js` to `<html>`, unique `<title>` (≤60 chars), unique meta description (120–160 chars), canonical `https://eniyiseofirmasi.com/<path>/`, Open Graph + Twitter tags, theme-color `#0F1115`, favicon links.
 - Asset paths are RELATIVE to the page (`assets/…` on the home page, `../assets/…` one level deep, `../../assets/…` two levels deep). Internal page links are ROOT-relative with a trailing slash (`/hizmetler/teknik-seo/`).
 - `<body class="sub">` on subpages. Exactly one `<h1>`. Breadcrumb (`nav.breadcrumb`) + BreadcrumbList JSON-LD on subpages.
-- JSON-LD must be valid JSON. Organization is always referenced as `{"@id":"https://eniyiseofirmasi.com/#org"}` (defined on the home page). Website: `{"@id":"https://eniyiseofirmasi.com/#website"}`.
+- JSON-LD must be valid JSON. Organization is always referenced as `{"@id":"https://eniyiseofirmasi.com/#org"}` (defined once per page in the shared site JSON-LD graph). Website: `{"@id":"https://eniyiseofirmasi.com/#website"}`.
 - Nav current page: `aria-current="location"` on the matching top-level nav link (Hizmetler for service and sector pages, Blog for blog posts).
 - Use only classes that exist in `assets/site.css`: `.container .page-hero .breadcrumb .eyebrow .lead .actions .section .section--mist .section--dark .section-head .btn .btn--primary .btn--ghost .card .grid-cards .svc-card .checks .steps .faq .callout .cta-band .prose .chip`. Section headings go in `<header class="section-head"><h2>…</h2></header>`.
 
@@ -55,3 +55,16 @@ Static Turkish website for "eniyiseofirması" (domain eniyiseofirmasi.com), an S
 - Include header and dated author metadata, dedicated 1200×630 cover, expert review, short answer, intro, numbered TOC, illustrated body and table, notes, FAQ, conclusion and CTA, references accordion, update strip, three related cards and author box.
 - Match visible FAQ answers to FAQPage. Keep BreadcrumbList and BlogPosting with original publication date, current modification date, Person author, cover image and verified reference URLs in citation.
 - Use assets/blog/<slug>.png for featured, social and listing images. Preserve existing text when migrating posts and update sitemap lastmod. Mark unverified or out-of-scope reference URLs as [URL KONTROL ET].
+
+
+## KALICI KURALLAR — Ankara SEO çalışması
+- Mevcut tasarım sistemini, sınıfları ve bileşenleri kullan. Yeni renk, font veya kütüphane ekleme.
+- Tüm metinler doğal ve doğru Türkçe olacak (ç, ğ, ı, İ, ö, ş, ü eksiksiz). URL slug'larında Türkçe karakter kullanma.
+- Uydurma yorum, puan, müşteri sayısı, istatistik, ödül veya adres yazma. Schema'ya AggregateRating ya da Review ekleme.
+- Fiziksel adres ekleme. Konum bilgisi "Ankara merkezli, Türkiye geneli çevrimiçi hizmet" şeklinde verilecek.
+- İlçe bazlı ince "doorway" sayfaları açma (ör. /cankaya-seo/). Yalnızca bu görevde istenen şehir sayfaları açılacak.
+- Her sayfada tek H1 olacak. Benzersiz <title> (≤60 karakter) ve meta description (140–160 karakter) olacak. Self-referencing canonical, og:title, og:description ve og:url bulunacak.
+- Yeni veya değişen her sayfa sitemap.xml'de olacak ve <lastmod> güncellenecek.
+- Bir bilgiyi bilmiyorsan uydurma. "TODO(İhsan): ..." notu bırak ve PR açıklamasında listele.
+
+Bu görevde yukarıdaki 140–160 karakter açıklama sınırı ve TODO(İhsan) biçimi önceliklidir. Mevcut İngilizce sayfaların dili korunur. 404 hata sayfaları noindex olarak kalır ve sitemap dışında tutulur. Organization ve WebSite tanımları her sayfada tek ortak JSON-LD bloğunda yer alır.
