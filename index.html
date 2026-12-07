@@ -189,21 +189,24 @@ main .join svg { display: block; }
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
+
+
+  <!-- language-alternates -->
+  <link rel="alternate" hreflang="tr" href="https://eniyiseofirmasi.com/">
+  <link rel="alternate" hreflang="en" href="https://eniyiseofirmasi.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://eniyiseofirmasi.com/">
+  <!-- /language-alternates -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": [
-        "ProfessionalService",
-        "Organization"
+        "Organization",
+        "ProfessionalService"
       ],
       "@id": "https://eniyiseofirmasi.com/#org",
       "name": "eniyiseofirması",
-      "alternateName": [
-        "eniyiseofirmasi.com",
-        "En İyi SEO Firması"
-      ],
       "url": "https://eniyiseofirmasi.com/",
       "logo": {
         "@type": "ImageObject",
@@ -211,100 +214,48 @@ main .join svg { display: block; }
         "width": 512,
         "height": 512
       },
-      "image": "https://eniyiseofirmasi.com/assets/og-image.png",
-      "description": "eniyiseofirması, Türkiye’de teknik SEO, yerel SEO, yapay zekâ görünürlüğü (GEO), SEO içerik üretimi ve SEO uyumlu web tasarım hizmetleri sunan bir stüdyodur.",
-      "slogan": "Birinci sayfa yetmez. Birinci sıra.",
-      "areaServed": {
-        "@type": "Country",
-        "name": "Türkiye"
-      },
-      "knowsAbout": [
-        "Teknik SEO",
-        "Yerel SEO",
-        "GEO",
-        "SEO içerik stratejisi",
-        "SEO uyumlu web tasarım",
-        "Diş kliniği SEO"
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "SEO ve GEO Hizmetleri",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "url": "https://eniyiseofirmasi.com/hizmetler/teknik-seo/",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Teknik SEO Hizmeti",
-              "url": "https://eniyiseofirmasi.com/hizmetler/teknik-seo/"
-            }
-          },
-          {
-            "@type": "Offer",
-            "url": "https://eniyiseofirmasi.com/hizmetler/yerel-seo/",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Yerel SEO ve Google Haritalar",
-              "url": "https://eniyiseofirmasi.com/hizmetler/yerel-seo/"
-            }
-          },
-          {
-            "@type": "Offer",
-            "url": "https://eniyiseofirmasi.com/hizmetler/geo-yapay-zeka-seo/",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "GEO: Yapay Zekâ SEO Hizmeti",
-              "url": "https://eniyiseofirmasi.com/hizmetler/geo-yapay-zeka-seo/"
-            }
-          },
-          {
-            "@type": "Offer",
-            "url": "https://eniyiseofirmasi.com/hizmetler/seo-icerik/",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "SEO Uyumlu İçerik Yazımı",
-              "url": "https://eniyiseofirmasi.com/hizmetler/seo-icerik/"
-            }
-          },
-          {
-            "@type": "Offer",
-            "url": "https://eniyiseofirmasi.com/hizmetler/seo-uyumlu-web-tasarim/",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "SEO Uyumlu Web Tasarım",
-              "url": "https://eniyiseofirmasi.com/hizmetler/seo-uyumlu-web-tasarim/"
-            }
-          },
-          {
-            "@type": "Offer",
-            "url": "https://eniyiseofirmasi.com/sektorler/dis-klinigi-seo/",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Diş Kliniği SEO",
-              "url": "https://eniyiseofirmasi.com/sektorler/dis-klinigi-seo/"
-            }
-          }
-        ]
-      },
       "email": "info@eniyiseofirmasi.com",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "customer support",
-        "email": "info@eniyiseofirmasi.com",
-        "areaServed": "TR",
-        "availableLanguage": "tr"
-      }
+      "description": "Ankara merkezli, Türkiye geneli çevrimiçi hizmet sunan SEO ve GEO stüdyosu.",
+      "founder": {
+        "@type": "Person",
+        "name": "Cafer İhsan Arpacı",
+        "url": "https://caferihsan.co"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Ankara"
+        },
+        {
+          "@type": "Country",
+          "name": "Türkiye"
+        }
+      ],
+      "sameAs": [
+        "https://caferihsan.co",
+        "https://kaptantechdigital.com"
+      ]
     },
     {
       "@type": "WebSite",
       "@id": "https://eniyiseofirmasi.com/#website",
       "url": "https://eniyiseofirmasi.com/",
       "name": "eniyiseofirması",
-      "inLanguage": "tr",
+      "inLanguage": [
+        "tr",
+        "en"
+      ],
       "publisher": {
         "@id": "https://eniyiseofirmasi.com/#org"
       }
-    },
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
       "@type": "WebPage",
       "@id": "https://eniyiseofirmasi.com/#webpage",
@@ -330,7 +281,7 @@ main .join svg { display: block; }
           "name": "eniyiseofirması nedir?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "eniyiseofirması, caferihsan.co çatısı altında Türkiye genelinde çevrimiçi hizmet veren bir SEO ve GEO stüdyosudur. Stüdyo, işletmelerin arama motorlarında ve yapay zekâ destekli aramalarda görünürlüğünü geliştirmeye yönelik çalışır."
+            "text": "eniyiseofirması, caferihsan.co çatısı altında Ankara merkezli, Türkiye geneli çevrimiçi hizmet sunan bir SEO ve GEO stüdyosudur. Stüdyo, işletmelerin arama motorlarında ve yapay zekâ destekli aramalarda görünürlüğünü geliştirmeye yönelik çalışır."
           }
         },
         {
@@ -362,12 +313,6 @@ main .join svg { display: block; }
   ]
 }
   </script>
-
-  <!-- language-alternates -->
-  <link rel="alternate" hreflang="tr" href="https://eniyiseofirmasi.com/">
-  <link rel="alternate" hreflang="en" href="https://eniyiseofirmasi.com/en/">
-  <link rel="alternate" hreflang="x-default" href="https://eniyiseofirmasi.com/">
-  <!-- /language-alternates -->
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -419,7 +364,7 @@ main .join svg { display: block; }
     <section class="hero" id="top" data-theme="light" aria-labelledby="hero-title">
       <div class="hero__head" data-speed="0.55">
         <p class="eyebrow">EN İYİ SEO FİRMASI · SEO · GEO · TEKNİK SEO</p>
-        <h1 id="hero-title"><span class="line"><span>Birinci sayfa yetmez.</span></span><span class="line"><span><span class="hl">Birinci sıra.</span></span></span></h1>
+        <h1 id="hero-title"><span class="line"><span>Birinci sayfa yetmez.</span></span> <span class="line"><span><span class="hl">Birinci sıra.</span></span></span></h1>
       </div>
       <div class="hero__side"><p>Google aramalarında ve yapay zekâ cevaplarında markanızı görünür kılıyoruz.</p><a class="join" href="/seo-analizi/"><i><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 1l4 4-4 4"/></svg></i>Ücretsiz analiz</a></div>
       <div class="float float--serp card" data-speed="-0.25" data-rot="-4" aria-hidden="true"><div class="serp__query"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg><span>en iyi seo firması</span></div><div class="result"><b>#1</b><div><span class="serp__url">eniyiseofirmasi.com</span><strong class="serp__title">En İyi SEO Firması · Ölçülebilir Sıralama</strong><p class="serp__snippet">Teknik SEO, içerik ve GEO ile Google'da ve yapay zekâ cevaplarında görünür olun.</p></div></div><div class="other"><div class="bar" style="width:70%"></div><div class="bar" style="width:90%"></div><div class="bar" style="width:55%"></div></div></div>
@@ -494,10 +439,11 @@ main .join svg { display: block; }
             <span class="svc-card__link">Detaylı incele <span aria-hidden="true">→</span></span>
           </a>
         </div>
+        <p>Ankara merkezli SEO ve GEO stüdyosu; Türkiye genelinde çevrimiçi hizmet. <a href="/ankara-seo/">Ankara’da SEO hizmetimizi</a> ve <a href="/ankara-web-tasarim/">Ankara web tasarım yaklaşımımızı</a> inceleyin.</p>
         <div class="faq" aria-label="Sık sorulan sorular">
           <details>
             <summary>eniyiseofirması nedir?</summary>
-            <p>eniyiseofirması, caferihsan.co çatısı altında Türkiye genelinde çevrimiçi hizmet veren bir SEO ve GEO stüdyosudur. Stüdyo, işletmelerin arama motorlarında ve yapay zekâ destekli aramalarda görünürlüğünü geliştirmeye yönelik çalışır.</p>
+            <p>eniyiseofirması, caferihsan.co çatısı altında Ankara merkezli, Türkiye geneli çevrimiçi hizmet sunan bir SEO ve GEO stüdyosudur. Stüdyo, işletmelerin arama motorlarında ve yapay zekâ destekli aramalarda görünürlüğünü geliştirmeye yönelik çalışır.</p>
           </details>
           <details>
             <summary>SEO sonuçları ne zaman görülür?</summary>
@@ -512,7 +458,7 @@ main .join svg { display: block; }
             <p>GEO, içeriklerin yapay zekâ destekli aramalarda anlaşılmasını ve kaynak olarak kullanılmasını kolaylaştırmaya yönelik çalışmalardır. Açık tanımlar, kaynaklandırılmış bilgiler ve tutarlı marka bilgileri bu çalışmaların parçasıdır.</p>
           </details>
         </div>
-        <div class="actions"><a class="btn btn--ghost" href="/sss/">Tüm sorular</a></div>
+        <div class="actions"><a class="btn btn--ghost" href="/sss/">Tüm sorular</a></div><div class="prose"><h2>Blogdan: Google’da görünürlük</h2><p><a href="/blog/google-sitemi-gostermiyor/">Web sitem Google’da çıkmıyor: nedenleri ve kontrol adımları</a> rehberimizde dizine eklenme sorunlarını inceleyin.</p></div>
       </div>
     </section>
 
@@ -536,6 +482,8 @@ main .join svg { display: block; }
         <div>
           <h2>Hizmetler</h2>
           <ul>
+          <li><a href="/ankara-seo/">Ankara SEO</a></li>
+          <li><a href="/ankara-web-tasarim/">Ankara web tasarım</a></li>
           <li><a href="/hizmetler/teknik-seo/">Teknik SEO</a></li>
           <li><a href="/hizmetler/yerel-seo/">Yerel SEO</a></li>
           <li><a href="/hizmetler/geo-yapay-zeka-seo/">GEO (Yapay zekâ SEO)</a></li>
@@ -559,6 +507,8 @@ main .join svg { display: block; }
           <h2>İletişim</h2>
           <address>
             <ul>
+              <li>Ankara, Türkiye</li>
+              <li>Ankara merkezli, Türkiye geneli çevrimiçi hizmet.</li>
               <li><a href="mailto:info@eniyiseofirmasi.com">info@eniyiseofirmasi.com</a></li>
               <li><a href="/iletisim/">İletişim sayfası</a></li>
             </ul>
