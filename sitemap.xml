@@ -19,7 +19,7 @@
   </url>
   <url>
     <loc>https://eniyiseofirmasi.com/hizmetler/teknik-seo/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://eniyiseofirmasi.com/hizmetler/teknik-seo/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://eniyiseofirmasi.com/en/services/technical-seo/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://eniyiseofirmasi.com/hizmetler/teknik-seo/" />
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://eniyiseofirmasi.com/hizmetler/seo-uyumlu-web-tasarim/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://eniyiseofirmasi.com/hizmetler/seo-uyumlu-web-tasarim/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://eniyiseofirmasi.com/en/services/seo-web-design/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://eniyiseofirmasi.com/hizmetler/seo-uyumlu-web-tasarim/" />
@@ -96,7 +96,7 @@
   </url>
   <url>
     <loc>https://eniyiseofirmasi.com/blog/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="tr" href="https://eniyiseofirmasi.com/blog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://eniyiseofirmasi.com/en/blog/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://eniyiseofirmasi.com/blog/" />
@@ -130,6 +130,26 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://eniyiseofirmasi.com/blog/google-sitemi-gostermiyor/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://eniyiseofirmasi.com/en/blog/why-google-is-not-showing-my-website/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://eniyiseofirmasi.com/blog/google-sitemi-gostermiyor/" />
+  </url>
+  <url>
+    <loc>https://eniyiseofirmasi.com/blog/teknik-seo-analizi/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://eniyiseofirmasi.com/assets/blog/teknik-seo-analizi.png</image:loc>
+    </image:image>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://eniyiseofirmasi.com/blog/teknik-seo-analizi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eniyiseofirmasi.com/en/blog/how-to-choose-an-seo-agency/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eniyiseofirmasi.com/blog/teknik-seo-analizi/" />
+  </url>
+  <url>
+    <loc>https://eniyiseofirmasi.com/blog/web-sitesi-yaptirirken-dikkat-edilecekler/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <image:image>
+      <image:loc>https://eniyiseofirmasi.com/assets/blog/web-sitesi-yaptirirken-dikkat-edilecekler.png</image:loc>
+    </image:image>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://eniyiseofirmasi.com/blog/web-sitesi-yaptirirken-dikkat-edilecekler/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://eniyiseofirmasi.com/en/blog/how-to-choose-an-seo-agency/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eniyiseofirmasi.com/blog/web-sitesi-yaptirirken-dikkat-edilecekler/" />
   </url>
   <url>
     <loc>https://eniyiseofirmasi.com/blog/seo-firmasi-nasil-secilir/</loc>
@@ -313,5 +333,5 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://eniyiseofirmasi.com/kvkk-aydinlatma-metni/" />
   </url>
   <url><loc>https://eniyiseofirmasi.com/ankara-seo/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://eniyiseofirmasi.com/ankara-web-tasarim/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://eniyiseofirmasi.com/ankara-web-tasarim/</loc><lastmod>2026-12-08</lastmod></url>
 </urlset>
